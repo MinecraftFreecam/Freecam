@@ -10,6 +10,7 @@ plugins {
 val jvmVersion = 16
 
 val gsonVersions = mapOf(
+    "26.4" to "2.15.0",
     "26.2" to "2.14.0",
     "1.21.11" to "2.13.2",
     "1.21.4" to "2.11.0",
