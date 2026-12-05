@@ -72,12 +72,11 @@ repositories {
 
     // Manually register the LWJGL repository. Otherwise, Loom tries to inject it
     // dynamically, causing premature repository resolution errors.
+    // Avoid matching '-mojang' versions in the exclusiveContent filter, allowing
+    // Gradle to find them on 'libraries.minecraft.net'.
     findByName("MavenCentralLWJGL") ?: exclusiveContent {
-        forRepositories(mavenCentral {
-            name = "MavenCentralLWJGL"
-            content { includeGroup("org.lwjgl") }
-        })
-        filter { includeGroup("org.lwjgl") }
+        forRepositories(mavenCentral { name = "MavenCentralLWJGL" })
+        filter { includeVersionByRegex("""org\.lwjgl""", ".*", """^(?!.*-mojang).*""") }
     }
 
     // Fletching Table automatically adds KikuGui repositories.
