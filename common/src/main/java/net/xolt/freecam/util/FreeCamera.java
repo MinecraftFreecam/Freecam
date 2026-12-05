@@ -157,7 +157,13 @@ public class FreeCamera extends AbstractClientPlayer {
 
     // Prevents fall damage sound when FreeCamera touches ground with noClip disabled.
     @Override
-    protected void checkFallDamage(double heightDifference, boolean onGround, @NotNull BlockState landedState, @NotNull BlockPos landedPosition) {
+    protected void checkFallDamage(
+        //? if <26.4-0
+        /*double heightDifference,*/
+        boolean onGround,
+        @NotNull BlockState landedState,
+        @NotNull BlockPos landedPosition
+    ) {
     }
 
     // Needed for hand swings to be shown in freecam since the player is replaced by FreeCamera in HeldItemRenderer.renderItem()

@@ -28,6 +28,24 @@ modmenu.curseforge_slug = "modmenu"
 modmenu.modrinth_id = "mOgUt4GM"
 
 
+["26.4"]
+reqs.mc = "26.4.x-0"
+
+deps.cloth = "26.3.161"
+reqs.cloth = "~26.4"
+deps.modmenu = "22.0.0-alpha.8"
+
+deps.fabric_api = "0.169.0+26.4"
+
+deps.neoforge_pr = ""
+deps.neoforge_version = "26.4.0.0-alpha"
+reqs.neoforge_version = ">=26.4.0-0"
+reqs.neoforge_loader = ">=1"
+
+# cloth-config not yet available for 26.4
+relationship.cloth-config.type = "none"
+
+
 ["26.3"]
 reqs.mc = "~26.3"
 

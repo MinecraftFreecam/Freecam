@@ -51,7 +51,8 @@ public class CameraMixin {
     *///? }
 
     // Removes the submersion overlay when underwater, in lava, or powdered snow.
-    @Inject(method = "getFluidInCamera", at = @At("HEAD"), cancellable = true)
+    //~ if >=26.4-0 getFluidInCamera -> getFogType
+    @Inject(method = "getFogType", at = @At("HEAD"), cancellable = true)
     public void onGetSubmersionType(CallbackInfoReturnable<FogType> cir) {
         if (Freecam.isEnabled() && ModConfig.get().shouldHideSubmersionFog()) {
             cir.setReturnValue(FogType.NONE);
