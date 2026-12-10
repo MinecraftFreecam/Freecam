@@ -4,8 +4,8 @@ default: patch
 
 # Prevent collision with Sable sub-levels
 
-Freecam only ignored collisions it could see through `BlockState#getCollisionShape`, so collisions handled in other places could still stop the camera.
+Freecam's collision options apply to block collision shapes, but some mods like Sable handle collision separately.
 
-Sable resolves collisions with its sub-levels separately, which meant the camera entity would still collide with them when all collisions were ignored.
+When "Ignore All Collision" is enabled, Freecam now disables camera physics, allowing the camera to pass through modded collisions like Sable sub-levels.
 
 Fixes [#464](https://github.com/MinecraftFreecam/Freecam/issues/464).
