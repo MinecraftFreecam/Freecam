@@ -38,7 +38,7 @@ deps.modmenu = "22.0.0-alpha.8"
 deps.fabric_api = "0.169.3+26.4"
 
 deps.neoforge_pr = ""
-deps.neoforge_version = "26.4.0.0-alpha"
+deps.neoforge_version = "26.4.0.4-beta"
 reqs.neoforge_version = ">=26.4.0-0"
 reqs.neoforge_loader = ">=1"
 
