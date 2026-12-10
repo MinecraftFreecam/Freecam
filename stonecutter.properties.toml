@@ -35,7 +35,7 @@ deps.cloth = "26.3.161"
 reqs.cloth = "~26.4"
 deps.modmenu = "22.0.0-alpha.8"
 
-deps.fabric_api = "0.169.0+26.4"
+deps.fabric_api = "0.169.3+26.4"
 
 deps.neoforge_pr = ""
 deps.neoforge_version = "26.4.0.0-alpha"
