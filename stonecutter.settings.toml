@@ -2,10 +2,11 @@
 "$schema" = "https://stonecutter.kikugie.dev/settings-schema/latest.json"
 
 # The version used by "reset active project"
-vcs = "26.3"
+vcs = "26.4"
 
 # Gradle projects to build for the corresponding Minecraft version.
 [versions]
+"26.4" = ["cloth-config", "common", "fabric", "neoforge"]
 "26.3" = ["cloth-config", "common", "fabric", "neoforge"]
 "26.2" = ["cloth-config", "common", "fabric", "neoforge"]
 "26.1:26.1.2" = ["cloth-config", "common", "fabric", "neoforge"]
