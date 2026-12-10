@@ -23,6 +23,8 @@
     "HitTargetSourceMixin",
     "HudItemOverlayMixin",
     "HudPlayerMixin",
+    //? if >=26.4-0
+    "InBlockOverlayMixin",
     "IrisHandRendererMixin",
     "KeyboardInputMixin",
     "KeyMappingMixin",
