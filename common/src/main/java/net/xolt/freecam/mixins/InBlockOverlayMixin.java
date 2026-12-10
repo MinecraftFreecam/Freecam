@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 /// Since 26.4, the in-wall overlay checks the camera position instead of the player's eye position,
 /// so it would render whenever the free camera is inside a block.
 @Mixin(LevelExtractor.class)
-public class LevelExtractorMixin {
+public class InBlockOverlayMixin {
 
     @Inject(method = "getViewBlockingState", at = @At("HEAD"), cancellable = true)
     private static void onGetViewBlockingState(LocalPlayer player, Frustum frustum, CallbackInfoReturnable<BlockState> cir) {
