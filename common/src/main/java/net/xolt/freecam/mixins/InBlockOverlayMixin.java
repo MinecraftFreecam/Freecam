@@ -16,7 +16,16 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(LevelExtractor.class)
 public class InBlockOverlayMixin {
 
-    @Inject(method = "getViewBlockingState", at = @At("HEAD"), cancellable = true)
+    @SuppressWarnings("UnresolvedMixinReference")
+    @Inject(
+        method = {
+            "getViewBlockingState", // Vanilla
+            "getViewBlockingStateAndPos", // NeoForge
+        },
+        at = @At("HEAD"),
+        require = 1, // Require either or both injection points, not all of them.
+        cancellable = true
+    )
     private static void onGetViewBlockingState(LocalPlayer player, Frustum frustum, CallbackInfoReturnable<BlockState> cir) {
         if (Freecam.isEnabled()) {
             cir.setReturnValue(null);
