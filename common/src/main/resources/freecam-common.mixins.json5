@@ -26,6 +26,8 @@
     "IrisHandRendererMixin",
     "KeyboardInputMixin",
     "KeyMappingMixin",
+    //? if >=26.4-0
+    "LevelExtractorMixin",
     //? if <1.21.6
     //"IrisShadowRendererMixin",
     "LivingEntityMixin",
