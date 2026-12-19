@@ -1,0 +1,8 @@
+[freecam.msg]
+enabled = "Freecam이 활성화되었습니다."
+disabled = "Freecam이 비활성화되었습니다."
+tripod.open = "카메라 %s 열기"
+tripod.close = "카메라 %s 닫기"
+tripod.reset = "카메라 %s 초기화"
+invalidRegex = "잘못된 정규식: %s"
+restricted.server = "현재 서버(%s)에서는 Freecam 사용이 제한됩니다."
