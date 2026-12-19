@@ -2,7 +2,7 @@
 freecam.controls = "Freecam"
 
 [key.freecam]
-toggle = "프리캠 전환"
+toggle = "Freecam 전환"
 controlPlayer.toggle = "플레이어 조종"
 tripod.reset = "삼각대 초기화"
 config.open = "설정 화면"

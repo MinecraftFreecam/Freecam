@@ -11,32 +11,32 @@ label = "이동 설정"
 tooltip = "카메라가 움직이는 방식입니다."
 
 flightMode.label = "비행 모드"
-flightMode.tooltip = "프리캠에서 사용하는 비행 방식입니다."
+flightMode.tooltip = "Freecam에서 사용하는 비행 방식입니다."
 flightMode.DEFAULT = "기본"
 flightMode.CREATIVE = "크리에이티브"
 
 speed.value = "값: %01.2f"
 speed.horizontal.label = "수평 속도"
-speed.horizontal.tooltip = "프리캠의 수평 이동 속도입니다."
+speed.horizontal.tooltip = "Freecam의 수평 이동 속도입니다."
 speed.vertical.label = "수직 속도"
-speed.vertical.tooltip = "프리캠의 수직 이동 속도입니다."
+speed.vertical.tooltip = "Freecam의 수직 이동 속도입니다."
 
 [freecam.config.collision]
 label = "충돌 설정"
-tooltip = "프리캠에서 통과할 수 있는 블록을 설정합니다."
+tooltip = "Freecam에서 통과할 수 있는 블록을 설정합니다."
 
 ignoreAll.label = "모든 충돌 무시"
-ignoreAll."tooltip[0]" = "프리캠에서 모든 블록을 통과할 수 있습니다."
+ignoreAll."tooltip[0]" = "Freecam에서 모든 블록을 통과할 수 있습니다."
 ignoreAll."tooltip[1]" = "§e위의 설정보다 우선합니다."
 
 ignoreTransparent.label = "투명한 블록 무시"
-ignoreTransparent.tooltip = "프리캠에서 투명한 블록을 통과할 수 있습니다."
+ignoreTransparent.tooltip = "Freecam에서 투명한 블록을 통과할 수 있습니다."
 
 ignoreOpenable.label = "열 수 있는 블록 무시"
-ignoreOpenable.tooltip = "프리캠에서 문/다락문/울타리 문을 통과할 수 있습니다."
+ignoreOpenable.tooltip = "Freecam에서 문/다락문/울타리 문을 통과할 수 있습니다."
 
 ignoreCustom.label = "사용자 지정 무시 목록"
-ignoreCustom.tooltip = "프리캠에서 지정한 블록을 통과할 수 있습니다."
+ignoreCustom.tooltip = "Freecam에서 지정한 블록을 통과할 수 있습니다."
 
 whitelist.ids.label = "무시할 ID"
 whitelist.ids."tooltip[0]" = "블록 ID를 사용합니다. 예: \"grass_block\""
@@ -51,7 +51,7 @@ alwaysCheck."tooltip[1]" = "충돌을 검사할지 설정합니다."
 
 [freecam.config.visual]
 label = "시각 설정"
-tooltip = "프리캠의 화면 표시 방식입니다."
+tooltip = "Freecam의 화면 표시 방식입니다."
 
 perspective.label = "시작 시점"
 perspective.tooltip = "카메라의 시작 시점입니다."
@@ -64,31 +64,31 @@ showPlayer.label = "플레이어 표시"
 showPlayer.tooltip = "원래 위치에 플레이어를 표시합니다."
 
 showHand.label = "손 표시"
-showHand.tooltip = "프리캠에서 손을 표시할지 설정합니다."
+showHand.tooltip = "Freecam에서 손을 표시할지 설정합니다."
 
 fullBright.label = "최대 밝기"
-fullBright.tooltip = "프리캠 중에 밝기를 높입니다."
+fullBright.tooltip = "Freecam 중에 밝기를 높입니다."
 
 showSubmersionFog.label = "잠김 안개 표시"
 showSubmersionFog.tooltip = "물속, 용암, 가루눈 속에서 안개 효과를 표시할지 설정합니다."
 
 outlinePlayer.label = "플레이어 윤곽선"
-outlinePlayer."tooltip[0]" = "프리캠을 활성화할 때 플레이어에 윤곽선을 적용합니다."
+outlinePlayer."tooltip[0]" = "Freecam을 활성화할 때 플레이어에 윤곽선을 적용합니다."
 outlinePlayer."tooltip[1]" = "\"플레이어 윤곽선 전환\" 조작 키로도 제어할 수 있습니다."
 
 [freecam.config.utility]
 label = "편의 설정"
-tooltip = "프리캠 부가 기능입니다."
+tooltip = "Freecam 부가 기능입니다."
 
 disableOnDamage.label = "피해를 입으면 비활성화"
-disableOnDamage.tooltip = "피해를 입으면 프리캠을 비활성화합니다."
+disableOnDamage.tooltip = "피해를 입으면 Freecam을 비활성화합니다."
 
 freezePlayer.label = "플레이어 고정"
-freezePlayer."tooltip[0]" = "프리캠이 활성화된 동안 플레이어가 움직이지 못하게 합니다."
+freezePlayer."tooltip[0]" = "Freecam이 활성화된 동안 플레이어가 움직이지 못하게 합니다."
 freezePlayer."tooltip[1]" = "§c경고: 멀티플레이에서는 사용을 권장하지 않습니다."
 
 interact.allow.label = "상호작용 허용"
-interact.allow."tooltip[0]" = "프리캠에서 블록/개체와 상호작용할 수 있는지 설정합니다."
+interact.allow."tooltip[0]" = "Freecam에서 블록/개체와 상호작용할 수 있는지 설정합니다."
 interact.allow."tooltip[1]" = "§c경고: 멀티플레이에서는 사용을 권장하지 않습니다."
 interact.mode.label = "상호작용 모드"
 interact.mode.tooltip = "블록/개체 상호작용의 기준입니다."
@@ -100,7 +100,7 @@ label = "멀티플레이 설정"
 tooltip = "멀티플레이 서버 관련 설정입니다."
 
 mode.label = "제한 모드"
-mode."tooltip[0]" = "특정 서버에서 프리캠 사용을 허용하거나 금지합니다."
+mode."tooltip[0]" = "특정 서버에서 Freecam 사용을 허용하거나 금지합니다."
 mode."tooltip[1]" = "(허용 목록 또는 차단 목록 사용)"
 mode.NONE = "제한 없음"
 mode.WHITELIST = "허용 목록"
@@ -114,8 +114,8 @@ blacklist.label = "차단 목록:"
 label = "알림 설정"
 tooltip = "알림을 표시하거나 숨깁니다."
 
-freecam.label = "프리캠 알림"
-freecam.tooltip = "프리캠에 들어가거나 나올 때 알려 줍니다."
+freecam.label = "Freecam 알림"
+freecam.tooltip = "Freecam에 들어가거나 나올 때 알려 줍니다."
 
 tripod.label = "삼각대 알림"
 tripod.tooltip = "삼각대 카메라에 들어가거나 나올 때 알려 줍니다."
