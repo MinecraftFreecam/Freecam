@@ -1,6 +1,8 @@
 [freecam.config.gui]
 title = "Freecam 설정"
-fallback.title = "설정 화면을 사용할 수 없습니다."
+
+  [freecam.config.gui.fallback]
+  title = "설정 화면을 사용할 수 없습니다."
 
 [freecam.config.controls]
 label = "조작 키"
@@ -10,112 +12,142 @@ tooltip = "Freecam 조작 키입니다."
 label = "이동 설정"
 tooltip = "카메라가 움직이는 방식입니다."
 
-flightMode.label = "비행 모드"
-flightMode.tooltip = "Freecam에서 사용하는 비행 방식입니다."
-flightMode.DEFAULT = "기본"
-flightMode.CREATIVE = "크리에이티브"
+  [freecam.config.movement.flightMode]
+  label = "비행 모드"
+  tooltip = "Freecam에서 사용하는 비행 방식입니다."
+  DEFAULT = "기본"
+  CREATIVE = "크리에이티브"
 
-speed.value = "값: %01.2f"
-speed.horizontal.label = "수평 속도"
-speed.horizontal.tooltip = "Freecam의 수평 이동 속도입니다."
-speed.vertical.label = "수직 속도"
-speed.vertical.tooltip = "Freecam의 수직 이동 속도입니다."
+  [freecam.config.movement.speed]
+  value = "값: %01.2f"
+
+    [freecam.config.movement.speed.horizontal]
+    label = "수평 속도"
+    tooltip = "Freecam의 수평 이동 속도입니다."
+
+    [freecam.config.movement.speed.vertical]
+    label = "수직 속도"
+    tooltip = "Freecam의 수직 이동 속도입니다."
 
 [freecam.config.collision]
 label = "충돌 설정"
 tooltip = "Freecam에서 통과할 수 있는 블록을 설정합니다."
 
-ignoreAll.label = "모든 충돌 무시"
-ignoreAll."tooltip[0]" = "Freecam에서 모든 블록을 통과할 수 있습니다."
-ignoreAll."tooltip[1]" = "§e위의 설정보다 우선합니다."
+  [freecam.config.collision.ignoreAll]
+  label = "모든 충돌 무시"
+  "tooltip[0]" = "Freecam에서 모든 블록을 통과할 수 있습니다."
+  "tooltip[1]" = "§e위의 설정보다 우선합니다."
 
-ignoreTransparent.label = "투명한 블록 무시"
-ignoreTransparent.tooltip = "Freecam에서 투명한 블록을 통과할 수 있습니다."
+  [freecam.config.collision.ignoreTransparent]
+  label = "투명한 블록 무시"
+  tooltip = "Freecam에서 투명한 블록을 통과할 수 있습니다."
 
-ignoreOpenable.label = "열 수 있는 블록 무시"
-ignoreOpenable.tooltip = "Freecam에서 문/다락문/울타리 문을 통과할 수 있습니다."
+  [freecam.config.collision.ignoreOpenable]
+  label = "열 수 있는 블록 무시"
+  tooltip = "Freecam에서 문/다락문/울타리 문을 통과할 수 있습니다."
 
-ignoreCustom.label = "사용자 지정 무시 목록"
-ignoreCustom.tooltip = "Freecam에서 지정한 블록을 통과할 수 있습니다."
+  [freecam.config.collision.ignoreCustom]
+  label = "사용자 지정 무시 목록"
+  tooltip = "Freecam에서 지정한 블록을 통과할 수 있습니다."
 
-whitelist.ids.label = "무시할 ID"
-whitelist.ids."tooltip[0]" = "블록 ID를 사용합니다. 예: \"grass_block\""
-whitelist.ids."tooltip[1]" = "네임스페이스를 생략하면 \"minecraft:\"로 간주합니다."
-whitelist.patterns.label = "무시할 정규식"
-whitelist.patterns."tooltip[0]" = "정규식 문법을 사용합니다."
-whitelist.patterns."tooltip[1]" = "전체 블록 ID와 비교합니다. 예: \"minecraft:grass_block\""
+[freecam.config.collision.whitelist.ids]
+label = "무시할 ID"
+"tooltip[0]" = '블록 ID를 사용합니다. 예: "grass_block"'
+"tooltip[1]" = '네임스페이스를 생략하면 "minecraft:"로 간주합니다.'
 
-alwaysCheck.label = "시작 시 항상 충돌 검사"
-alwaysCheck."tooltip[0]" = "§7시작 시점§r이 §7모든 충돌 무시§r를 사용 중일 때도"
-alwaysCheck."tooltip[1]" = "충돌을 검사할지 설정합니다."
+[freecam.config.collision.whitelist.patterns]
+label = "무시할 정규식"
+"tooltip[0]" = "정규식 문법을 사용합니다."
+"tooltip[1]" = '전체 블록 ID와 비교합니다. 예: "minecraft:grass_block"'
+
+  [freecam.config.collision.alwaysCheck]
+  label = "시작 시 항상 충돌 검사"
+  "tooltip[0]" = "§7시작 시점§r이 §7모든 충돌 무시§r를 사용 중일 때도"
+  "tooltip[1]" = "충돌을 검사할지 설정합니다."
 
 [freecam.config.visual]
 label = "시각 설정"
 tooltip = "Freecam의 화면 표시 방식입니다."
 
-perspective.label = "시작 시점"
-perspective.tooltip = "카메라의 시작 시점입니다."
-perspective.FIRST_PERSON = "1인칭"
-perspective.THIRD_PERSON = "3인칭"
-perspective.THIRD_PERSON_MIRROR = "거울"
-perspective.INSIDE = "내부"
+  [freecam.config.visual.perspective]
+  label = "시작 시점"
+  tooltip = "카메라의 시작 시점입니다."
+  FIRST_PERSON = "1인칭"
+  THIRD_PERSON = "3인칭"
+  THIRD_PERSON_MIRROR = "거울"
+  INSIDE = "내부"
 
-showPlayer.label = "플레이어 표시"
-showPlayer.tooltip = "원래 위치에 플레이어를 표시합니다."
+  [freecam.config.visual.showPlayer]
+  label = "플레이어 표시"
+  tooltip = "원래 위치에 플레이어를 표시합니다."
 
-showHand.label = "손 표시"
-showHand.tooltip = "Freecam에서 손을 표시할지 설정합니다."
+  [freecam.config.visual.showHand]
+  label = "손 표시"
+  tooltip = "Freecam에서 손을 표시할지 설정합니다."
 
-fullBright.label = "최대 밝기"
-fullBright.tooltip = "Freecam 중에 밝기를 높입니다."
+  [freecam.config.visual.fullBright]
+  label = "최대 밝기"
+  tooltip = "Freecam 중에 밝기를 높입니다."
 
-showSubmersionFog.label = "잠김 안개 표시"
-showSubmersionFog.tooltip = "물속, 용암, 가루눈 속에서 안개 효과를 표시할지 설정합니다."
+  [freecam.config.visual.showSubmersionFog]
+  label = "잠김 안개 표시"
+  tooltip = "물속, 용암, 가루눈 속에서 안개 효과를 표시할지 설정합니다."
 
-outlinePlayer.label = "플레이어 윤곽선"
-outlinePlayer."tooltip[0]" = "Freecam을 활성화할 때 플레이어에 윤곽선을 적용합니다."
-outlinePlayer."tooltip[1]" = "\"플레이어 윤곽선 전환\" 조작 키로도 제어할 수 있습니다."
+  [freecam.config.visual.outlinePlayer]
+  label = "플레이어 윤곽선"
+  "tooltip[0]" = "Freecam을 활성화할 때 플레이어에 윤곽선을 적용합니다."
+  "tooltip[1]" = '"플레이어 윤곽선 전환" 조작 키로도 제어할 수 있습니다.'
 
 [freecam.config.utility]
 label = "편의 설정"
 tooltip = "Freecam 부가 기능입니다."
 
-disableOnDamage.label = "피해를 입으면 비활성화"
-disableOnDamage.tooltip = "피해를 입으면 Freecam을 비활성화합니다."
+  [freecam.config.utility.disableOnDamage]
+  label = "피해를 입으면 비활성화"
+  tooltip = "피해를 입으면 Freecam을 비활성화합니다."
 
-freezePlayer.label = "플레이어 고정"
-freezePlayer."tooltip[0]" = "Freecam이 활성화된 동안 플레이어가 움직이지 못하게 합니다."
-freezePlayer."tooltip[1]" = "§c경고: 멀티플레이에서는 사용을 권장하지 않습니다."
+  [freecam.config.utility.freezePlayer]
+  label = "플레이어 고정"
+  "tooltip[0]" = "Freecam이 활성화된 동안 플레이어가 움직이지 못하게 합니다."
+  "tooltip[1]" = "§c경고: 멀티플레이에서는 사용을 권장하지 않습니다."
 
-interact.allow.label = "상호작용 허용"
-interact.allow."tooltip[0]" = "Freecam에서 블록/개체와 상호작용할 수 있는지 설정합니다."
-interact.allow."tooltip[1]" = "§c경고: 멀티플레이에서는 사용을 권장하지 않습니다."
-interact.mode.label = "상호작용 모드"
-interact.mode.tooltip = "블록/개체 상호작용의 기준입니다."
-interact.mode.CAMERA = "카메라"
-interact.mode.PLAYER = "플레이어"
+[freecam.config.utility.interact.allow]
+label = "상호작용 허용"
+"tooltip[0]" = "Freecam에서 블록/개체와 상호작용할 수 있는지 설정합니다."
+"tooltip[1]" = "§c경고: 멀티플레이에서는 사용을 권장하지 않습니다."
+
+[freecam.config.utility.interact.mode]
+label = "상호작용 모드"
+tooltip = "블록/개체 상호작용의 기준입니다."
+CAMERA = "카메라"
+PLAYER = "플레이어"
 
 [freecam.config.servers]
 label = "멀티플레이 설정"
 tooltip = "멀티플레이 서버 관련 설정입니다."
 
-mode.label = "제한 모드"
-mode."tooltip[0]" = "특정 서버에서 Freecam 사용을 허용하거나 금지합니다."
-mode."tooltip[1]" = "(허용 목록 또는 차단 목록 사용)"
-mode.NONE = "제한 없음"
-mode.WHITELIST = "허용 목록"
-mode.BLACKLIST = "차단 목록"
+  [freecam.config.servers.mode]
+  label = "제한 모드"
+  "tooltip[0]" = "특정 서버에서 Freecam 사용을 허용하거나 금지합니다."
+  "tooltip[1]" = "(허용 목록 또는 차단 목록 사용)"
+  NONE = "제한 없음"
+  WHITELIST = "허용 목록"
+  BLACKLIST = "차단 목록"
 
-whitelist.label = "허용 목록:"
+  [freecam.config.servers.whitelist]
+  label = "허용 목록:"
 
-blacklist.label = "차단 목록:"
+  [freecam.config.servers.blacklist]
+  label = "차단 목록:"
 
 [freecam.config.notification]
 label = "알림 설정"
 tooltip = "알림을 표시하거나 숨깁니다."
 
-freecam.label = "Freecam 알림"
-freecam.tooltip = "Freecam에 들어가거나 나올 때 알려 줍니다."
+  [freecam.config.notification.freecam]
+  label = "Freecam 알림"
+  tooltip = "Freecam에 들어가거나 나올 때 알려 줍니다."
 
-tripod.label = "삼각대 알림"
-tripod.tooltip = "삼각대 카메라에 들어가거나 나올 때 알려 줍니다."
+  [freecam.config.notification.tripod]
+  label = "삼각대 알림"
+  tooltip = "삼각대 카메라에 들어가거나 나올 때 알려 줍니다."
