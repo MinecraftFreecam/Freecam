@@ -1,9 +1,17 @@
-[key.category]
-freecam.controls = "Freecam"
+[key.category.freecam]
+controls = "Freecam"
 
 [key.freecam]
 toggle = "Freecam 전환"
-controlPlayer.toggle = "플레이어 조종"
-tripod.reset = "삼각대 초기화"
-config.open = "설정 화면"
-outlinePlayer.toggle = "플레이어 윤곽선 전환"
+
+  [key.freecam.controlPlayer]
+  toggle = "플레이어 조종"
+
+  [key.freecam.tripod]
+  reset = "삼각대 초기화"
+
+  [key.freecam.config]
+  open = "설정 화면"
+
+  [key.freecam.outlinePlayer]
+  toggle = "플레이어 윤곽선 전환"
