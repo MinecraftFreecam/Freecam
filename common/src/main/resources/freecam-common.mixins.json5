@@ -9,6 +9,7 @@
   },
   "client": [
     "AvatarRendererMixin",
+    "BaseSpawnerMixin",
     "BlockStateBaseMixin",
     "CameraMixin",
     "ClientPacketListenerMixin",
