@@ -10,3 +10,11 @@ invalidRegex = "ترکیب regex غیرمعتبر: %s"
 
   [freecam.msg.restricted]
   server = "فری کم در این سرور محدود شده است (%s)."
+  onEnable = "Enabling Freecam is not allowed by %s."
+  features = "Restricted by %s: %s"
+  localPolicy = "your server policies"
+
+    [freecam.msg.restricted.feature]
+    ignoringCollision = "ignoring collision"
+    fullBrightness = "full brightness"
+    cameraInteractions = "camera interactions"

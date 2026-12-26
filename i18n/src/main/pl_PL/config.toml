@@ -124,7 +124,7 @@ PLAYER = "Gracz"
 
 [freecam.config.servers]
 label = "Opcje gry wieloosobowej"
-tooltip = "Opcje dotyczące serwerów wieloosobowych."
+tooltip = "Opcje dotyczące gracza wieloosobowego."
 
   [freecam.config.servers.mode]
   label = "Tryb ograniczony"
@@ -151,3 +151,27 @@ tooltip = "Pokaż/Ukryj powiadomienia."
   [freecam.config.notification.tripod]
   label = "Powiadomienia ze statywu"
   tooltip = "Powiadamia o wejściu/wyjściu ze statywu."
+
+[freecam.config.serverPolicy]
+description = "§7Te opcje ograniczają użycie Freecam przez innych graczy łączących się ze światami jednego gracza przez LAN. Dotyczy to tylko graczy korzystających z kompatybilnego modu Freecam, takiego jak ten."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Zezwalaj na Freecam"
+  tooltip = "Czy gracze mogą używać darmowego kamu."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Zezwól na ignorowanie kolizji"
+  tooltip = "Czy gracze mogą podróżować przez bloki w darmowym kamerze."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Zezwól na pełną jasność"
+  tooltip = "Czy gracze mogą użyć pełnej jasności w darmowym kamerze."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Zezwól na interakcje z kamerą"
+  tooltip = "Czy gracze mogą wchodzić w interakcje z blokami/podmiotami z perspektywy kamery w darmowym kamerze."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Zastosuj zasady do mnie"
+  "tooltip[0]" = "Czy powyższa polityka ogranicza cię również w świecie graczy."
+  "tooltip[1]" = "§7Zastosuje, czy świat jest otwarty na LAN."

@@ -124,7 +124,7 @@ PLAYER = "Гравець"
 
 [freecam.config.servers]
 label = "Параметри багатокористувацької гри"
-tooltip = "Параметри для багатокористувацьких серверів."
+tooltip = "Параметри, що стосуються мультиплеєра."
 
   [freecam.config.servers.mode]
   label = "Режим обмеження"
@@ -151,3 +151,27 @@ tooltip = "Показати або приховати сповіщення."
   [freecam.config.notification.tripod]
   label = "Сповіщення штатива"
   tooltip = "Сповіщає вас, коли ви входите/виходите в режим камери зі штативом."
+
+[freecam.config.serverPolicy]
+description = "§7Ці параметри обмежують використання Freecam іншими гравцями, що сполучаються до ваших однокористувацьких світів за локально. Це впливає тільки на гравців за сумісним модом Freecam, наприклад на цей."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Дозволити Freecam"
+  tooltip = "Чи гравці можуть використовувати freecam."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Дозволити Ігнорування зіткнення"
+  tooltip = "Чи гравці можуть подорожувати крізь блоки безкоштовно."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Дозволити повну яскравість"
+  tooltip = "Чи гравці можуть використовувати повну яскравість безкоштовно."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Дозволити взаємодії з камери"
+  tooltip = "Чи гравці можуть взаємодіяти з блоками/об'єктами з точки зору камери у freecam."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Застосувати політику до мене"
+  "tooltip[0]" = "Чи політики вгорі також обмежують вас в однокористувацьких світах."
+  "tooltip[1]" = "§7Застосовується чи ні світ відкритий для БАГАТО."

@@ -10,3 +10,11 @@ invalidRegex = "Неприпустимий регулярний вираз: %s"
 
   [freecam.msg.restricted]
   server = "Freecam обмежено на цьому сервері (%s)."
+  onEnable = "Увімкнення Freecam не допускається версією %s."
+  features = "Restricted by %s: %s"
+  localPolicy = "правила вашого сервера"
+
+    [freecam.msg.restricted.feature]
+    ignoringCollision = "ігнорування зіткнення"
+    fullBrightness = "повна яскравість"
+    cameraInteractions = "взаємодія з камерою"

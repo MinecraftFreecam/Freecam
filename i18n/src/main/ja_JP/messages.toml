@@ -10,3 +10,11 @@ invalidRegex = "正規表現が無効です: %s"
 
   [freecam.msg.restricted]
   server = "現在のサーバー (%s) ではFreecamが制限されています。"
+  onEnable = "%s によってフリーカムを有効にすることはできません。"
+  features = "%sによって制限されています: %s"
+  localPolicy = "あなたのサーバーポリシー"
+
+    [freecam.msg.restricted.feature]
+    ignoringCollision = "衝突を無視中"
+    fullBrightness = "完全な明るさ"
+    cameraInteractions = "カメラの操作"

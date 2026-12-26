@@ -124,7 +124,7 @@ PLAYER = "玩家"
 
 [freecam.config.servers]
 label = "多人遊戲選項"
-tooltip = "與多人遊戲伺服器相關的選項。"
+tooltip = "Options relating to multiplayer."
 
   [freecam.config.servers.mode]
   label = "限制模式"
@@ -151,3 +151,27 @@ tooltip = "顯示/隱藏通知"
   [freecam.config.notification.tripod]
   label = "三腳架通知"
   tooltip = "在進入/離開三腳架攝影機時通知你。"
+
+[freecam.config.serverPolicy]
+description = "§7These options restrict Freecam usage by other players connecting to your singleplayer worlds over LAN. This only affects players using a compatible Freecam mod, such as this one."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Allow Freecam"
+  tooltip = "Whether players can use freecam."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Allow Ignoring Collision"
+  tooltip = "Whether players can travel through blocks in freecam."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Allow Full Brightness"
+  tooltip = "Whether players can use full brightness in freecam."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Allow Camera Interactions"
+  tooltip = "Whether players can interact with blocks/entities from the camera's perspective in freecam."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Apply Policies to Me"
+  "tooltip[0]" = "Whether the policies above also restrict you in singleplayer worlds."
+  "tooltip[1]" = "§7Applies whether or not the world is open to LAN."

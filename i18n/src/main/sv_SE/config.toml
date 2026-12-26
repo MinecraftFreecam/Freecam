@@ -124,7 +124,7 @@ PLAYER = "Spelare"
 
 [freecam.config.servers]
 label = "Flerspelaralternativ"
-tooltip = "Alternativ relaterade till flerspelarservrar."
+tooltip = "Alternativ relaterade till multiplayer."
 
   [freecam.config.servers.mode]
   label = "Begränsning läge"
@@ -151,3 +151,27 @@ tooltip = "Visa eller dölj aviseringar."
   [freecam.config.notification.tripod]
   label = "Stativ Notifikationer"
   tooltip = "Notifierar dig när du anger/avslutar stativkameror."
+
+[freecam.config.serverPolicy]
+description = "§7Dessa alternativ begränsar Freecam-användningen av andra spelare som ansluter till dina enspelarvärldar över LAN. Detta påverkar bara spelare som använder ett kompatibelt Freecam-mod, som denna."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Tillåt Freecam"
+  tooltip = "Om spelare kan använda freecam."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Tillåt Ignorering av kollision"
+  tooltip = "Om spelare kan resa genom block i freecam."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Tillåt full ljusstyrka"
+  tooltip = "Om spelare kan använda full ljusstyrka i freecam."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Tillåt kamerainteraktioner"
+  tooltip = "Huruvida spelare kan interagera med block/enheter ur kamerans perspektiv i freecam."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Tillämpa policyer för mig"
+  "tooltip[0]" = "Om policyn ovan också begränsa dig i singleplayer världar."
+  "tooltip[1]" = "§7Gäller om världen är öppen för LAN eller inte."

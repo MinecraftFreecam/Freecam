@@ -124,7 +124,7 @@ PLAYER = "Jogador"
 
 [freecam.config.servers]
 label = "Multijogador"
-tooltip = "Definições relacionadas aos servidores multijogador."
+tooltip = "Opções relacionadas com o multiplayer."
 
   [freecam.config.servers.mode]
   label = "Modo restringido"
@@ -151,3 +151,27 @@ tooltip = "Exibe ou oculta as notificações."
   [freecam.config.notification.tripod]
   label = "Notificações do Tripé"
   tooltip = "Notifica-te quando entrares/saíres de um tripé de câmaras."
+
+[freecam.config.serverPolicy]
+description = "§7Essas opções restringem o uso do Freecam por outros jogadores conectando-se aos mundos de um jogador por LAN. Isso afeta apenas os jogadores usando um mod Freecam compatível, como este."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Permitir Freecam"
+  tooltip = "Se os jogadores podem usar freecam."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Permitir Ignorar colisão"
+  tooltip = "Se os jogadores podem viajar através de blocos no freecam."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Permitir o brilho total"
+  tooltip = "Se os jogadores podem usar o brilho máximo no freecam."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Permitir Interações de Câmera"
+  tooltip = "Se jogadores podem interagir com blocos/entidades da perspectiva da câmera em freecam."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Aplicar políticas para mim"
+  "tooltip[0]" = "Se as políticas acima também restringem você em mundos de um jogador."
+  "tooltip[1]" = "§7Aplica se o mundo está ou não aberto a LAN."

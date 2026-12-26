@@ -124,7 +124,7 @@ PLAYER = "Joueur"
 
 [freecam.config.servers]
 label = "Multijoueurs"
-tooltip = "Options en rapport avec les serveurs multijoueurs."
+tooltip = "Options relatives au multijoueur."
 
   [freecam.config.servers.mode]
   label = "Mode restreint"
@@ -151,3 +151,27 @@ tooltip = "Afficher ou cacher les notifications."
   [freecam.config.notification.tripod]
   label = "Notifications du tripode"
   tooltip = "Vous avertit lorsque vous entrez ou sortez de caméras de tripode."
+
+[freecam.config.serverPolicy]
+description = "§7Ces options restreignent l'utilisation de Freecam par d'autres joueurs se connectant à vos mondes en mode solo en LAN. Cela n'affecte que les joueurs utilisant un mod Freecam compatible, comme celui-ci."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Autoriser Freecam"
+  tooltip = "Si les joueurs peuvent utiliser freecam."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Permettre d'ignorer la collision"
+  tooltip = "Si les joueurs peuvent traverser des blocs en freecam."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Permettre la pleine luminosité"
+  tooltip = "Si les joueurs peuvent utiliser la pleine luminosité dans freecam."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Autoriser les interactions avec l'appareil photo"
+  tooltip = "Si les joueurs peuvent interagir avec les blocs/entités du point de vue de la caméra en freecam."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Appliquer les politiques à moi"
+  "tooltip[0]" = "Si les politiques ci-dessus vous restreignent également dans les mondes en mode solo."
+  "tooltip[1]" = "§7Applique si le monde est ouvert ou non au LAN."
