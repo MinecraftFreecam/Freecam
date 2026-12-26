@@ -11,6 +11,7 @@
     "AvatarRendererMixin",
     "BlockStateBaseMixin",
     "CameraMixin",
+    "ClientLevelTrackingMixin",
     "ClientPacketListenerMixin",
     //? if >=1.21.11
     "EnablePlayerOutlineMixin",
