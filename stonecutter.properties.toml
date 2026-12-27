@@ -29,6 +29,7 @@ modmenu.modrinth_id = "mOgUt4GM"
 
 
 ["26.4"]
+supported_mc_versions = ["26.4", "26.4.1"]
 reqs.mc = "26.4.x-0"
 
 deps.cloth = "26.4.162"
