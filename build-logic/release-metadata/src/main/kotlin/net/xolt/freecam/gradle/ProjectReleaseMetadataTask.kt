@@ -3,6 +3,7 @@ package net.xolt.freecam.gradle
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.encodeToStream
+import net.xolt.freecam.model.Environment
 import net.xolt.freecam.model.ModMetadata
 import net.xolt.freecam.model.ProjectReleaseMetadata
 import net.xolt.freecam.model.Relationship
@@ -25,6 +26,9 @@ abstract class ProjectReleaseMetadataTask : DefaultTask() {
 
     @get:Input
     abstract val displayName: Property<String>
+
+    @get:Input
+    abstract val environment: Property<Environment>
 
     @get:Input
     abstract val loader: Property<String>
@@ -61,6 +65,7 @@ abstract class ProjectReleaseMetadataTask : DefaultTask() {
                 }
             }
         })
+        environment.convention(Environment.CLIENT_ONLY_SERVER_OPTIONAL)
         loader.convention(meta.map { it.loader })
         minecraft.convention(meta.map { it.mc })
         supportedMinecraftVersions.convention(meta.map { it.supportedMinecraftVersions })
@@ -84,6 +89,7 @@ abstract class ProjectReleaseMetadataTask : DefaultTask() {
 
         val metadata = ProjectReleaseMetadata(
             displayName = displayName.get(),
+            environment = environment.get(),
             loader = loader.get(),
             minecraft = mc,
             filename = artifactFileName.get(),
