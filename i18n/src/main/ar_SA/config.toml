@@ -124,7 +124,7 @@ PLAYER = "Player"
 
 [freecam.config.servers]
 label = "Multiplayer Options"
-tooltip = "Options relating to multiplayer servers."
+tooltip = "Options relating to multiplayer."
 
   [freecam.config.servers.mode]
   label = "Restriction mode"
@@ -151,3 +151,27 @@ tooltip = "Show or hide notifications."
   [freecam.config.notification.tripod]
   label = "Tripod Notifications"
   tooltip = "Notifies you when entering/exiting tripod cameras."
+
+[freecam.config.serverPolicy]
+description = "§7These options restrict Freecam usage by other players connecting to your singleplayer worlds over LAN. This only affects players using a compatible Freecam mod, such as this one."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Allow Freecam"
+  tooltip = "Whether players can use freecam."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Allow Ignoring Collision"
+  tooltip = "Whether players can travel through blocks in freecam."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Allow Full Brightness"
+  tooltip = "Whether players can use full brightness in freecam."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Allow Camera Interactions"
+  tooltip = "Whether players can interact with blocks/entities from the camera's perspective in freecam."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Apply Policies to Me"
+  "tooltip[0]" = "Whether the policies above also restrict you in singleplayer worlds."
+  "tooltip[1]" = "§7Applies whether or not the world is open to LAN."

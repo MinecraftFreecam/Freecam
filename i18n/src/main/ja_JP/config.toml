@@ -124,7 +124,7 @@ PLAYER = "プレーヤー"
 
 [freecam.config.servers]
 label = "マルチプレイヤーオプション"
-tooltip = "マルチプレイヤーサーバーに関するオプション。"
+tooltip = "マルチプレイヤーに関するオプションです。"
 
   [freecam.config.servers.mode]
   label = "制限モード"
@@ -151,3 +151,27 @@ tooltip = "通知を表示または非表示にします。"
   [freecam.config.notification.tripod]
   label = "三脚の通知"
   tooltip = "三脚カメラへの入室/退室を通知します。"
+
+[freecam.config.serverPolicy]
+description = "§7これらのオプションは、LAN経由でシングルプレイヤーのワールドに接続している他のプレイヤーによるフリーカムの使用を制限します。 これは、このような互換性のあるFreecam modを使用しているプレーヤーにのみ影響します。"
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Freecam を許可"
+  tooltip = "プレイヤーがfreecamを使用できるかどうか。"
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "衝突の無視を許可"
+  tooltip = "プレイヤーがフリーカム内のブロックを移動できるかどうか。"
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "完全な明るさを許可する"
+  tooltip = "プレイヤーがフリーカムでフル輝度を使用できるかどうか。"
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "カメラの操作を許可する"
+  tooltip = "カメラの観点からフリーカムでブロック/エンティティを操作できるかどうか。"
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "ポリシーを自分に適用"
+  "tooltip[0]" = "上記のポリシーもシングルプレイヤーの世界であなたを制限するかどうか。"
+  "tooltip[1]" = "§7世界がLANに開放されているかどうかを設定します。"

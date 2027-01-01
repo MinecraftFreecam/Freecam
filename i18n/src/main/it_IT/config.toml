@@ -124,7 +124,7 @@ PLAYER = "Giocatore"
 
 [freecam.config.servers]
 label = "Opzioni Multigiocatore"
-tooltip = "Opzioni relative ai server multigiocatore."
+tooltip = "Opzioni relative al multiplayer."
 
   [freecam.config.servers.mode]
   label = "Modalità con Restrizione"
@@ -151,3 +151,27 @@ tooltip = "Mostra o nascondi le notifiche."
   [freecam.config.notification.tripod]
   label = "Notifiche Treppiedi"
   tooltip = "Ti avvisa quando entri/esci dalla Camera libera a Treppiedi."
+
+[freecam.config.serverPolicy]
+description = "§7Queste opzioni limitano l'utilizzo di Freecam da parte di altri giocatori che si connettono ai tuoi mondi di giocatore singolo su LAN. Questo influenza solo i giocatori che usano un mod Freecam compatibile, come questo."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Consenti Freecam"
+  tooltip = "Indica se i giocatori possono usare freecam."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Permetti Collisione Ignorata"
+  tooltip = "Se i giocatori possono viaggiare attraverso blocchi in freecam."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Permetti Piena Luminosità"
+  tooltip = "Se i giocatori possono usare la piena luminosità nel freecam."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Consenti Interazioni Fotocamera"
+  tooltip = "Se i giocatori possono interagire con i blocchi/entità dal punto di vista della fotocamera in freecam."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Applica Politiche a me"
+  "tooltip[0]" = "Se le politiche di cui sopra ti limitano anche nei mondi di giocatore singolo."
+  "tooltip[1]" = "§7Si applica se il mondo è aperto o no alla LAN."

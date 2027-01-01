@@ -10,3 +10,11 @@ invalidRegex = "无效的正则表达式：%s"
 
   [freecam.msg.restricted]
   server = "Freecam 在本服务器禁止使用。（%s）"
+  onEnable = "%s 不允许启用Freecam"
+  features = "受 %s限制： %s"
+  localPolicy = "您的服务器策略"
+
+    [freecam.msg.restricted.feature]
+    ignoringCollision = "忽略碰撞数"
+    fullBrightness = "完全亮度"
+    cameraInteractions = "相机互动"

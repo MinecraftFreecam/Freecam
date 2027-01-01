@@ -124,7 +124,7 @@ PLAYER = "Spieler"
 
 [freecam.config.servers]
 label = "Mehrspieler Optionen"
-tooltip = "Optionen in Bezug auf Mehrspieler Servers."
+tooltip = "Optionen in Bezug auf Mehrspieler."
 
   [freecam.config.servers.mode]
   label = "Einschränkungsmodus"
@@ -151,3 +151,27 @@ tooltip = "Benachrichtigungen anzeigen oder verstecken."
   [freecam.config.notification.tripod]
   label = "Stativ Benachrichtigungen"
   tooltip = "Benachrichtigt dich, wenn du Stativkameras betrittst/verlässt."
+
+[freecam.config.serverPolicy]
+description = "§7Diese Optionen beschränken die Freecam-Nutzung durch andere Spieler, die sich mit deinen Einzelspieler-Welten über LAN verbinden. Dies betrifft nur Spieler, die einen kompatiblen Freecam-Modus verwenden, wie diese."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Freecam erlauben"
+  tooltip = "Ob Spieler Freecam benutzen können."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Ignorieren von Kollision erlauben"
+  tooltip = "Ob Spieler durch Blöcke in Freecam reisen können."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Volle Helligkeit erlauben"
+  tooltip = "Ob Spieler volle Helligkeit in Freecam verwenden können."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Kamera-Interaktionen erlauben"
+  tooltip = "Ob Spieler mit Blöcken/Entitäten aus der Perspektive der Kamera in Freecam interagieren können."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Richtlinien für mich anwenden"
+  "tooltip[0]" = "Ob die obigen Richtlinien dich auch in Singleplayer-Welten einschränken."
+  "tooltip[1]" = "§7Gilt ob die Welt für LAN geöffnet ist oder nicht."

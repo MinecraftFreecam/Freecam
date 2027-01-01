@@ -10,3 +10,11 @@ invalidRegex = "Expressão inválida: %s"
 
   [freecam.msg.restricted]
   server = "O Freecam é restrito neste servidor (%s)."
+  onEnable = "A ativação de Freecam não é permitida por %s."
+  features = "Restrito por %s: %s"
+  localPolicy = "suas políticas de servidor"
+
+    [freecam.msg.restricted.feature]
+    ignoringCollision = "ignorando colisão"
+    fullBrightness = "todo o brilho"
+    cameraInteractions = "interações da câmera"

@@ -124,7 +124,7 @@ PLAYER = "Игрок"
 
 [freecam.config.servers]
 label = "Настройки сетевой игры"
-tooltip = "Настройки для сетевых серверов."
+tooltip = "Опции для мультиплеера."
 
   [freecam.config.servers.mode]
   label = "Режим ограничения"
@@ -151,3 +151,27 @@ tooltip = "Показать или скрыть уведомления."
   [freecam.config.notification.tripod]
   label = "Уведомления штатива"
   tooltip = "Уведомляет вас при входе/выходе в режим камеры со штативом."
+
+[freecam.config.serverPolicy]
+description = "§7Эти опции ограничивают использование Freecam другими игроками, подключенными к одному игроку по локальной сети. Это влияет только на игроков, использующих совместимый Freecam мод, такой как этот."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Разрешить Freecam"
+  tooltip = "Если игроки могут использовать свободный доступ."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Разрешить Игнорирование столкновений"
+  tooltip = "Можно ли игроки путешествовать через блоки в фрикеме."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Разрешить полную яркость"
+  tooltip = "Если игроки могут использовать полную яркость в фрикаме."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Разрешить взаимодействие с камерой"
+  tooltip = "Могут ли игроки взаимодействовать с блоками/сущностями с точки зрения камеры в freecam."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Применить политики к мне"
+  "tooltip[0]" = "Вне зависимости от того, ограничивают ли приведенные выше правила в мирах одиночного игрока."
+  "tooltip[1]" = "§7Использует, открыт ли мир в локальной сети."

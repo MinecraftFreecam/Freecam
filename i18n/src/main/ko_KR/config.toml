@@ -124,7 +124,7 @@ PLAYER = "플레이어"
 
 [freecam.config.servers]
 label = "멀티플레이 설정"
-tooltip = "멀티플레이 서버 관련 설정입니다."
+tooltip = "Options relating to multiplayer."
 
   [freecam.config.servers.mode]
   label = "제한 모드"
@@ -151,3 +151,27 @@ tooltip = "알림을 표시하거나 숨깁니다."
   [freecam.config.notification.tripod]
   label = "삼각대 알림"
   tooltip = "삼각대 카메라에 들어가거나 나올 때 알려 줍니다."
+
+[freecam.config.serverPolicy]
+description = "§7These options restrict Freecam usage by other players connecting to your singleplayer worlds over LAN. This only affects players using a compatible Freecam mod, such as this one."
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "Allow Freecam"
+  tooltip = "Whether players can use freecam."
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "Allow Ignoring Collision"
+  tooltip = "Whether players can travel through blocks in freecam."
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "Allow Full Brightness"
+  tooltip = "Whether players can use full brightness in freecam."
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "Allow Camera Interactions"
+  tooltip = "Whether players can interact with blocks/entities from the camera's perspective in freecam."
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "Apply Policies to Me"
+  "tooltip[0]" = "Whether the policies above also restrict you in singleplayer worlds."
+  "tooltip[1]" = "§7Applies whether or not the world is open to LAN."

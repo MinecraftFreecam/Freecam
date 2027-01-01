@@ -124,7 +124,7 @@ PLAYER = "玩家"
 
 [freecam.config.servers]
 label = "多人游戏选项"
-tooltip = "关于多人游戏服务器的选项。"
+tooltip = "与多人游戏相关的选项。"
 
   [freecam.config.servers.mode]
   label = "限制模式"
@@ -151,3 +151,27 @@ tooltip = "显示或隐藏通知。"
   [freecam.config.notification.tripod]
   label = "自由视角通知"
   tooltip = "进入/退出自由视角时通知你。"
+
+[freecam.config.serverPolicy]
+description = "§7这些选项限制其他玩家通过LAN连接到您的单人世界的Freecam使用量。 这只会影响使用兼容的 Freecam 模组的玩家。"
+
+  [freecam.config.serverPolicy.allowFreecam]
+  label = "允许 Freecam"
+  tooltip = "玩家是否可以使用免费版。"
+
+  [freecam.config.serverPolicy.allowIgnoringCollision]
+  label = "允许忽略碰撞。"
+  tooltip = "玩家是否可以在自由区中通过方块。"
+
+  [freecam.config.serverPolicy.allowFullBright]
+  label = "允许完全亮度"
+  tooltip = "玩家是否可以使用完全亮度。"
+
+  [freecam.config.serverPolicy.allowCameraInteractions]
+  label = "允许相机互动"
+  tooltip = "玩家是否能够从摄像头的角度与方块/实体交互自由电话。"
+
+  [freecam.config.serverPolicy.applyToHost]
+  label = "应用策略给我"
+  "tooltip[0]" = "上面的策略是否也限制了你在单人游戏中的世界。"
+  "tooltip[1]" = "§7适用于世界是否对局域网开放。"
