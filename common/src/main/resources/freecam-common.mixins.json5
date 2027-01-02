@@ -33,6 +33,7 @@
     //"IrisShadowRendererMixin",
     "LivingEntityMixin",
     "LocalPlayerMixin",
+    "LocalPlayerViewMixin",
     "MinecraftMixin",
     "MultiPlayerGameModeMixin",
     "OptionsMixin"

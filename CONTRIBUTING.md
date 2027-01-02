@@ -29,6 +29,7 @@ but we are in the process of migrating core functionality into `:core`, see [min
 Sometimes it is possible to write code that has no dependency on Minecraft itself, or to isolate its Minecraft dependencies behind small view interfaces.
 
 Typically, implementation logic should live in `:core`, with `:common` being responsible for plumbing it into Minecraft-specific classes & lifecycles.
+For example, `LocalPlayerView` is injected into `LocalPlayer` by `:common`'s `LocalPlayerViewMixin`.
 
 This separation allows us to write unit tests for core functionality without needing to run Minecraft itself, or repeat those tests across Minecraft versions.
 
