@@ -10,8 +10,10 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.ChunkPos;
 import net.xolt.freecam.config.ModBindings;
 import net.xolt.freecam.config.ModConfig;
-import net.xolt.freecam.config.model.ServerRestrictedFeature;
 import net.xolt.freecam.config.keys.Tickable;
+import net.xolt.freecam.config.model.ServerRestrictedFeature;
+import net.xolt.freecam.features.DisableOnDamage;
+import net.xolt.freecam.minecraft.LocalPlayerView;
 import net.xolt.freecam.network.HostedServerPolicy;
 import net.xolt.freecam.network.ServerPolicies;
 import net.xolt.freecam.tripod.TripodRegistry;
@@ -41,6 +43,10 @@ public class Freecam {
     private static boolean playerControlEnabled = false;
     private static boolean disableNextTick = false;
     private static boolean outlineEnabled = false;
+    private static final DisableOnDamage disableOnDamage = new DisableOnDamage(
+        ModConfig::get,
+        () -> (LocalPlayerView) MC.player
+    );
     private static final TripodRegistry tripods = new TripodRegistry();
     private static TripodSlot activeTripod = TripodSlot.NONE;
     private static FreeCamera freeCamera;
@@ -54,9 +60,11 @@ public class Freecam {
     public static void preTick(Minecraft mc) {
         ServerPolicies.get().setHostPolicy(mc.hasSingleplayerServer() ? HostedServerPolicy.get().forHost() : null);
 
-        // Disable if the previous tick asked us to,
+        boolean damaged = disableOnDamage.tick();
+
+        // Disable if the previous tick asked us to, the player was damaged,
         // or Freecam is restricted on the current server
-        if ((disableNextTick || isRestricted()) && isEnabled()) {
+        if ((disableNextTick || damaged || isRestricted()) && isEnabled()) {
             disable();
         }
         disableNextTick = false;
