@@ -264,7 +264,7 @@ public class Freecam {
             if (i > 0) {
                 names.append(", ");
             }
-            names.append(features.get(i).getName());
+            names.append(Component.translatable(features.get(i).translationKey()));
         }
         return names;
     }

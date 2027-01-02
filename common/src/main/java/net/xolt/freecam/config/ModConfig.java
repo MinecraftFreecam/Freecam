@@ -11,10 +11,8 @@ import net.xolt.freecam.config.load.ConfigLoader;
 import net.xolt.freecam.config.load.ConfigSerializer;
 import net.xolt.freecam.config.load.ModConfigLoader;
 import net.xolt.freecam.config.load.RawJsonPreservingSerializer;
-import net.xolt.freecam.config.model.FlightMode;
 import net.xolt.freecam.config.model.ModConfigDTO;
 import net.xolt.freecam.config.model.ModConfigImpl;
-import net.xolt.freecam.config.model.Perspective;
 import net.xolt.freecam.config.model.ServerRestrictedFeature;
 
 import java.nio.file.Path;
@@ -22,7 +20,7 @@ import java.util.List;
 
 import static net.xolt.freecam.Freecam.MC;
 
-public interface ModConfig {
+public interface ModConfig extends ConfigView {
 
     /**
      * Called once, early during mod initialization.
@@ -47,57 +45,5 @@ public interface ModConfig {
         return ConfigControllerRegistry.get(ModConfigImpl.class).getConfig();
     }
 
-    FlightMode getFlightMode();
-
-    double getHorizontalSpeed();
-
-    double getVerticalSpeed();
-
-    boolean ignoreAllCollision();
-
-    boolean shouldCheckInitialCollision();
-
     boolean ignoreCollisionWith(Block block);
-
-    Perspective getInitialPerspective();
-
-    boolean shouldShowPlayer();
-
-    default boolean shouldHidePlayer() {
-        return !shouldShowPlayer();
-    }
-
-    boolean shouldShowHand();
-
-    default boolean shouldHideHand() {
-        return !shouldShowHand();
-    }
-
-    boolean isFullBrightEnabled();
-
-    boolean shouldShowSubmersionFog();
-
-    default boolean shouldHideSubmersionFog() {
-        return !shouldShowSubmersionFog();
-    }
-
-    boolean shouldDisableOnDamage();
-
-    boolean shouldFreezePlayer();
-
-    boolean shouldPreventInteractions();
-
-    boolean allowInteractionsFromCamera();
-
-    boolean allowInteractionsFromPlayer();
-
-    boolean isRestrictedOnServer(String serverIp);
-
-    List<ServerRestrictedFeature> getServerRestrictedFeatures();
-
-    boolean shouldNotifyFreecam();
-
-    boolean shouldNotifyTripod();
-
-    boolean shouldOutlinePlayer();
 }
