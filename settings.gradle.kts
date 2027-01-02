@@ -55,6 +55,6 @@ stonecutter {
     create(rootProject, file("stonecutter.settings.toml"))
 }
 
-include("branding", "config", "i18n")
+include("branding", "core", "config", "i18n")
 
 rootProject.name = "freecam"

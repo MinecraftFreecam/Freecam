@@ -56,6 +56,7 @@ dependencies {
     compileOnly(libs.sponge.mixin)
     compileOnly(libs.mixinextras.common)
     annotationProcessor(libs.mixinextras.common)
+    compileOnly(project(":core"))
     compileOnly(project(":config"))
     i18nResources(project(":i18n"))
 }
