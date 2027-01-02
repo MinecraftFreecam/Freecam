@@ -12,6 +12,7 @@ mdg = "2.0.147" # https://projects.neoforged.net/neoforged/ModDevGradle
 fletchingtable = "0.1.0-alpha.23"
 batik = "1.19"
 foojay-resolver = "1.0.0"
+jetbrains-annotations = "26.1.0"
 tomlkt = "0.6.0"
 semver = "3.1.0"
 serialization-json = "1.10.0"
@@ -27,6 +28,7 @@ sponge-mixin = { group = "org.spongepowered", name = "mixin", version.ref = "mix
 mixinextras-common = { group = "io.github.llamalad7", name = "mixinextras-common", version.ref = "mixinextras" }
 mixinextras-fabric = { group = "io.github.llamalad7", name = "mixinextras-fabric", version.ref = "mixinextras" }
 mixinextras-neoforge = { group = "io.github.llamalad7", name = "mixinextras-neoforge", version.ref = "mixinextras" }
+jetbrains-annotations = { group = "org.jetbrains", name = "annotations", version.ref = "jetbrains-annotations" }
 batik-codec = { group = "org.apache.xmlgraphics", name = "batik-codec", version.ref = "batik" }
 batik-transcoder = { group = "org.apache.xmlgraphics", name = "batik-transcoder", version.ref = "batik" }
 kotlin-semver = { group = "io.github.z4kn4fein", name = "semver", version.ref = "semver" }

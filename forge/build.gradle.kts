@@ -89,7 +89,7 @@ fun DependencyHandler.include(dependencyNotation: Any, shadowJarConfig: ShadowJa
 }
 
 dependencies {
-    compileOnlyApi("org.jetbrains:annotations:26.0.2")
+    compileOnly(libs.jetbrains.annotations)
     annotationProcessor(libs.sponge.mixin) {
         artifact { classifier = "processor" }
     }
