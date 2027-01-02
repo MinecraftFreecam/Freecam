@@ -89,7 +89,7 @@ fun DependencyHandler.include(dependencyNotation: Any, shadowJarConfig: ShadowJa
 }
 
 dependencies {
-    compileOnlyApi("org.jetbrains:annotations:26.0.2")
+    compileOnly(libs.jetbrains.annotations)
     annotationProcessor(libs.sponge.mixin) {
         artifact { classifier = "processor" }
     }
@@ -104,6 +104,7 @@ dependencies {
     // Forge's ModListScreen renders the Mod logo at 50px high
     // We use a 100px icon to scale well.
     extraResources(project(":branding", configuration = "icon_100"))
+    bundle(api(project(":core"))!!)
     bundle(api(project(":config"))!!)
 
     sc.node.sibling("cloth-config")?.let {

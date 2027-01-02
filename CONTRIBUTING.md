@@ -20,13 +20,24 @@ Import the project as a standard Gradle project. In IntelliJ, this is known as a
 
 ## Project structure
 
-The project is structured into several sub-projects. Most of the mod itself lives in `:common`, and this is where most changes should be made.
+The project is structured into several sub-projects. Most of the mod itself currently lives in `:common`,
+but we are in the process of migrating core functionality into `:core`, see [minecraft-agnostic code](#minecraft-agnostic-code) below.
 `:fabric`, `:neoforge`, and `:forge` contain implementation details specific to those loaders; avoid making changes here unless necessary.
 
 ### Minecraft-agnostic code
 
-Sometimes it is possible to write code that has no dependency on Minecraft itself. In these cases, consider introducing a dedicated `java-library` sub-project.
+Sometimes it is possible to write code that has no dependency on Minecraft itself, or to isolate its Minecraft dependencies behind small view interfaces.
+
+Typically, implementation logic should live in `:core`, with `:common` being responsible for plumbing it into Minecraft-specific classes & lifecycles.
+
+This separation allows us to write unit tests for core functionality without needing to run Minecraft itself, or repeat those tests across Minecraft versions.
+
+If the code is logically distinct enough, it may be appropriate to introduce a dedicated `java-library` sub-project for it.
 For example, `:config` contains most of the configuration system's implementation and its unit tests; it can be built without any Minecraft version(s).
+
+> [!CAUTION]
+> View interfaces must not rely on Minecraft names, as remapping will not be applied outside of Minecraft sub-projects.
+> Typically, this means introducing `freecam$`-prefixed and `@Unique`-annotated wrapper methods for any Minecraft members that need to be accessed by view interfaces.
 
 ### User-visible text
 

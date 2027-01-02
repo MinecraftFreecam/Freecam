@@ -1,7 +1,7 @@
 [[build]]
-# Projects that don't depend on Minecraft, like :config
+# Projects that don't depend on Minecraft
 name = "Core"
-gradle_args = [":config:check"]
+gradle_args = [":core:check", ":config:check"]
 
 [[build]]
 name = "Tooling"

@@ -49,6 +49,7 @@ dependencies {
         // We use a 96px icon because it is a multiple of 24.
         extraResources(project(":branding", configuration = "icon_96"))
     }
+    bundle(api(project(":core"))!!)
     bundle(api(project(":config"))!!)
     sc.node.sibling("cloth-config")?.let {
         val clothVersion = requireNotNull(meta.deps["cloth"]) {

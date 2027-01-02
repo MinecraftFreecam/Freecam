@@ -78,6 +78,7 @@ dependencies {
 
     // ModMenu renders the icon at (64px * GUI_SCALE)
     extraResources(project(":branding", configuration = "icon_128"))
+    bundle(api(project(":core"))!!)
     bundle(api(project(":config"))!!)
 
     sc.node.sibling("cloth-config")?.let {

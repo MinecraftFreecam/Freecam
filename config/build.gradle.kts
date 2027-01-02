@@ -46,8 +46,7 @@ repositories {
 }
 
 dependencies {
-    // TODO: version catalog
-    compileOnly("org.jetbrains:annotations:26.1.0")
+    compileOnlyApi(libs.jetbrains.annotations)
     implementation("org.slf4j:slf4j-api") {
         version {
             prefer("2.0.17")
